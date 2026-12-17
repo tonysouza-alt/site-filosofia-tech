@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lora:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 
@@ -16,7 +16,7 @@
     <header class="header">
         <div class="container header-container">
             <div class="logo">
-             <li><a href="sobre.html">Sobre</a></li>
+                <a href="index.html">Pensamento <span>&</span> Código</a>
             </div>
             
             <nav class="nav">
@@ -25,7 +25,7 @@
                     <li><a href="#" class="filter-btn" data-filter="filosofia">Filosofia</a></li>
                     <li><a href="#" class="filter-btn" data-filter="literatura">Literatura</a></li>
                     <li><a href="#" class="filter-btn" data-filter="tecnologia">Tecnologia</a></li>
-                    <li><a href="artigo.html">Sobre</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
                 </ul>
             </nav>
 
@@ -72,60 +72,59 @@
         <section class="articles-section">
             <h2 class="section-title">Publicações Recentes</h2>
             
-            <!-- Novo Artigo de Tecnologia -->
-<article class="card" data-category="tecnologia">
-    <span class="tag tag-tech">Tecnologia & Código</span>
-    <h3 class="card-title">
-        <a href="semantica-e-compilacao.html" style="text-decoration: none; color: inherit;">
-            Semântica e Compilação: O Que a Tradução dos Algoritmos nos Ensina
-        </a>
-    </h3>
-    <p class="card-excerpt">
-        Uma reflexão sobre os limites da tradução, a perda de nuances na compilação e o que a transformação de código em instruções revela sobre a linguagem.
-    </p>
-    <div class="meta"><span>5 min de leitura</span></div>
-</article>
-    </h3>
-    <p class="card-excerpt">
-        Uma reflexão sobre os limites da tradução, a perda de nuances na compilação e o que a transformação de código em instruções revela sobre a linguagem.
-    </p>
-    <div class="meta"><span>5 min de leitura</span></div>
-</article>
-               <!-- Card de Filosofia -->
-<article class="card" data-category="filosofia">
-    <span class="tag tag-filosofia">Filosofia & Sociedade</span>
-    <h3 class="card-title">
-        <a href="artigo.html" style="text-decoration: none; color: inherit;">
-            Título do Seu Artigo de Filosofia
-        </a>
-    </h3>
-    <p class="card-excerpt">Um breve resumo de 2 ou 3 linhas sobre a reflexão abordada no texto.</p>
-    <div class="meta"><span>4 min de leitura</span></div>
-</article>
+            <div class="articles-grid">
 
-<!-- Card de Literatura -->
-<article class="card" data-category="literatura">
-    <span class="tag tag-literatura">Literatura & Poética</span>
-    <h3 class="card-title">
-        <a href="artigo.html" style="text-decoration: none; color: inherit;">
-            Título do Seu Artigo de Literatura
-        </a>
-    </h3>
-    <p class="card-excerpt">Um breve resumo do ensaio sobre a obra, autor ou estudo linguístico.</p>
-    <div class="meta"><span>6 min de leitura</span></div>
-</article>
+                <!-- Novo Ensaio de Filosofia -->
+                <article class="card" data-category="filosofia">
+                    <span class="tag tag-filosofia">Filosofia & Sociedade</span>
+                    <h3 class="card-title">
+                        <a href="robos-humanizados-e-humanos-artificiais.html" style="text-decoration: none; color: inherit;">
+                            Robôs humanizados e humanos artificiais: um ensaio sobre a conexão e o distanciamento na era digital
+                        </a>
+                    </h3>
+                    <p class="card-excerpt">
+                        Um percurso em cinco movimentos que parte do cotidiano — a pressa, o automático e os afetos editados — até o retrato coletivo sustentado por dados globais e brasileiros.
+                    </p>
+                    <div class="meta"><span>10 min de leitura</span></div>
+                </article>
 
-<!-- Card de Tecnologia -->
-<article class="card" data-category="tecnologia">
-    <span class="tag tag-tech">Tecnologia & Código</span>
-    <h3 class="card-title">
-        <a href="artigo.html" style="text-decoration: none; color: inherit;">
-            Título do Seu Artigo de Tecnologia
-        </a>
-    </h3>
-    <p class="card-excerpt">Um breve resumo sobre a lógica de programação, algoritmos ou engenharia de software.</p>
-    <div class="meta"><span>5 min de leitura</span></div>
-</article>
+                <!-- Artigo de Tecnologia -->
+                <article class="card" data-category="tecnologia">
+                    <span class="tag tag-tech">Tecnologia & Código</span>
+                    <h3 class="card-title">
+                        <a href="semantica-e-compilacao.html" style="text-decoration: none; color: inherit;">
+                            Semântica e Compilação: O Que a Tradução dos Algoritmos nos Ensina
+                        </a>
+                    </h3>
+                    <p class="card-excerpt">
+                        Uma reflexão sobre os limites da tradução, a perda de nuances na compilação e o que a transformação de código em instruções revela sobre a linguagem.
+                    </p>
+                    <div class="meta"><span>5 min de leitura</span></div>
+                </article>
+
+                <!-- Card de Literatura (placeholder para o próximo texto) -->
+                <article class="card" data-category="literatura">
+                    <span class="tag tag-literatura">Literatura & Poética</span>
+                    <h3 class="card-title">
+                        <a href="artigo.html" style="text-decoration: none; color: inherit;">
+                            Título do Seu Artigo de Literatura
+                        </a>
+                    </h3>
+                    <p class="card-excerpt">Um breve resumo do ensaio sobre a obra, autor ou estudo linguístico.</p>
+                    <div class="meta"><span>6 min de leitura</span></div>
+                </article>
+
+                <!-- Card de Tecnologia (placeholder para o próximo texto) -->
+                <article class="card" data-category="tecnologia">
+                    <span class="tag tag-tech">Tecnologia & Código</span>
+                    <h3 class="card-title">
+                        <a href="artigo.html" style="text-decoration: none; color: inherit;">
+                            Título do Seu Artigo de Tecnologia
+                        </a>
+                    </h3>
+                    <p class="card-excerpt">Um breve resumo sobre a lógica de programação, algoritmos ou engenharia de software.</p>
+                    <div class="meta"><span>5 min de leitura</span></div>
+                </article>
 
             </div>
         </section>
@@ -163,6 +162,6 @@
     </footer>
 
     <!-- CONEXÃO COM O JAVASCRIPT -->
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>
